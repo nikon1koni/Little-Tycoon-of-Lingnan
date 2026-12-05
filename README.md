@@ -187,8 +187,9 @@ Little-Tycoon-of-Lingnan/
 ├── README.md
 ├── .gitignore
 ├── images/                       # 演示动图（README 引用）
-├── game-design.md                # 游戏设计文档
-├── teamwork.md                   # 团队分工
+├── docs/                         # 项目文档
+│   ├── game-design.md            # 游戏设计文档
+│   └── teamwork.md               # 团队分工
 └── 岭南小富翁/                     # Unity 工程根目录
     ├── Assets/
     │   ├── Script/                 # 21 个 C# 脚本（见下表）
@@ -237,8 +238,8 @@ Little-Tycoon-of-Lingnan/
 
 | 文档 | 内容 |
 | --- | --- |
-| [📄 游戏设计文档](game-design.md) | 核心框架、设计价值、棋盘与目标系统、核心循环、经济系统、美术音频方向，附「设计稿与最终实现的差异」 |
-| [📄 团队分工](teamwork.md) | 6 人分工、协作方式与排期约定 |
+| [📄 游戏设计文档](docs/game-design.md) | 核心框架、设计价值、棋盘与目标系统、核心循环、经济系统、美术音频方向，附「设计稿与最终实现的差异」 |
+| [📄 团队分工](docs/teamwork.md) | 6 人分工、协作方式与排期约定 |
 
 ## 👥 开发团队与分工
 
